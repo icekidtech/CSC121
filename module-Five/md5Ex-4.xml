@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE customerProfile [
+    <!ELEMENT customerProfile (name, email, phone)>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT email (#PCDATA)>
+    <!ELEMENT phone (#PCDATA)>
+]>
+<customerProfile>
+    <name>Jane Smith</name>
+    <email>jane.smith@example.com</email>
+    <phone>123-456-7890</phone>
+</customerProfile>

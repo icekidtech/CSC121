@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Book information section -->
+<book>
+    <!-- Title of the book -->
+    <title>Introduction to XML</title>
+    <!-- Author of the book -->
+    <author>John Doe</author>
+    <!-- Publication year -->
+    <publicationYear>2022</publicationYear>
+</book>

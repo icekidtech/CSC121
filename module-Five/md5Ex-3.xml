@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <product>
+        <name>Wireless Mouse</name>
+        <price>15.99</price>
+    </product>
+    <product>
+        <name>USB Keyboard</name>
+        <price>12.50</price>
+    </product>
+</catalog>
