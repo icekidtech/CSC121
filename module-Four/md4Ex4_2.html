@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rectangle Area & Perimeter Calculator</title>
+    <script type="text/javascript">
+        function calculate() {
+            // Get values from input fields
+            var length = parseFloat(document.calcForm.length.value);
+            var width = parseFloat(document.calcForm.width.value);
+
+            // Calculate area and perimeter
+            var area = length * width;
+            var perimeter = 2 * (length + width);
+
+            // Display results in output fields
+            document.calcForm.areaBox.value = area;
+            document.calcForm.perimeterBox.value = perimeter;
+        }
+    </script>
+</head>
+<body>
+    <h2>Rectangle Area & Perimeter Calculator</h2>
+    <form name="calcForm">
+        <label for="length">Length:</label>
+        <input type="text" name="length" id="length"><br><br>
+
+        <label for="width">Width:</label>
+        <input type="text" name="width" id="width"><br><br>
+
+        <label for="areaBox">Area:</label>
+        <input type="text" name="areaBox" id="areaBox" readonly><br><br>
+
+        <label for="perimeterBox">Perimeter:</label>
+        <input type="text" name="perimeterBox" id="perimeterBox" readonly><br><br>
+
+        <input type="button" value="Calculate" onclick="calculate()">
+    </form>
+</body>
+</html>
