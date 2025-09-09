@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h2>Simple Calculator</h2>
+    <form>
+        <input type="text" id="display" readonly><br><br>
+        <button type="button" onclick="display.value += '7'">7</button>
+        <button type="button" onclick="display.value += '8'">8</button>
+        <button type="button" onclick="display.value += '9'">9</button>
+        <button type="button" onclick="display.value += '/'">/</button><br>
+        <button type="button" onclick="display.value += '4'">4</button>
+        <button type="button" onclick="display.value += '5'">5</button>
+        <button type="button" onclick="display.value += '6'">6</button>
+        <button type="button" onclick="display.value += '*'">*</button><br>
+        <button type="button" onclick="display.value += '1'">1</button>
+        <button type="button" onclick="display.value += '2'">2</button>
+        <button type="button" onclick="display.value += '3'">3</button>
+        <button type="button" onclick="display.value += '-'">-</button><br>
+        <button type="button" onclick="display.value += '0'">0</button>
+        <button type="button" onclick="display.value = ''">C</button>
+        <button type="button" onclick="display.value = eval(display.value)">=</button>
+        <button type="button" onclick="display.value += '+'">+</button>
+    </form>
+</body>
+</html>
